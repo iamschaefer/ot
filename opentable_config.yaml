@@ -1,0 +1,12 @@
+# opentable_config.yaml
+restaurant: "Carbone"
+party_size: 2
+dates:
+  - "2025-12-15"
+  - "2025-12-16"
+preferred_time: "20:00"
+time_window:
+  earliest: "19:00"
+  latest: "21:00"
+booking_time: "00:00"  # when reservations open
+result_dir: "./reservations"
